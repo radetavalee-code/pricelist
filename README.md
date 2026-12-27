@@ -1,2 +1,3 @@
-# pricelist
-Price list The Brainiacs
+# Price list The Brainiacs
+
+Halaman price list aplikasi premium The Brainiacs.
